@@ -7,7 +7,7 @@ mongoose.connect("mongodb://127.0.0.1:27017/artgallery", {
 });
 
 const artworks = [
-  { title: "Sunset Dreams", artist: "Bhaskar", description: "Soft orange skies melt into the horizon, capturing the warmth and calm of a perfect evening.", image: "https://media.istockphoto.com/id/1007655754/photo/colorful-oil-painting-on-canvas.webp" },
+  { title: "Sunset Dreams", artist: "Bhaskar", description: "Soft orange skies melt into the horizon, capturing the warmth and calm of a perfect evening.", image: "https://media.istockphoto.com/id/941893050/photo/colorful-oil-painting-on-canvas-texture.jpg?s=612x612&w=0&k=20&c=d9dX3jxTigx7PsmMuNnIMwnok-mT23kjjKAiapLAljk=" },
   { title: "Golden Fields", artist: "Dolly Raj", description: "Endless meadows basking in the golden glow of sunlight — a scene of rustic serenity and hope.", image: "https://images.unsplash.com/photo-1536924940846-227afb31e2a5?auto=format&fit=crop&w=600" },
   { title: "Ocean Whispers", artist: "Utkarsh Raj", description: "Gentle waves sing their eternal song to the shore, whispering stories of distant lands.", image: "https://plus.unsplash.com/premium_photo-1723207840887-fecd6cfe5b17?auto=format&fit=crop&w=600" },
   { title: "Forest Light", artist: "Kishan Raj", description: "Sunbeams pierce through lush greenery, painting the forest floor with light and life.", image: "https://images.unsplash.com/photo-1688589011009-7951556eb63b?auto=format&fit=crop&w=600" },
